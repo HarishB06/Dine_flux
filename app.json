@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "DineFlux",
+    "slug": "food-order-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "foodorderapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.harishbabu28.dineflux",
+      "adaptiveIcon": {
+        "backgroundColor": "#2D0A4E",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash.png",
+          "imageWidth": 250,
+          "resizeMode": "contain",
+          "backgroundColor": "#2D0A4E",
+          "dark": {
+            "image": "./assets/images/splash.png",
+            "backgroundColor": "#2D0A4E"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a069991f-f2f7-4883-bf8a-eea1692deb99"
+      }
+    },
+    "owner": "harishbabu28"
+  }
+}
